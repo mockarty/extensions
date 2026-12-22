@@ -1,12 +1,12 @@
 {
   "id": "mockarty.llm-openai",
   "name": "LLM provider: OpenAI",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A complete OpenAI-compatible contour: chat completions (streaming and not), tool calling, embeddings, models — plus the failures that actually break integrations: 429 with Retry-After, 401, 500, context-length, truncation and content filtering. Point your client's base URL at the mock and test without a key or a bill.",
   "author": {"name": "Mockarty", "url": "https://mockarty.ru"},
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

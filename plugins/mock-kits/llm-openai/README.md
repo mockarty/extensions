@@ -6,7 +6,7 @@ A complete OpenAI-compatible contour: chat completions (streaming and not), tool
 
 ```bash
 mockarty-cli plugin pack examples/plugins/llm-openai
-mockarty-cli plugin install mockarty.llm-openai-1.0.0.zip
+mockarty-cli plugin install mockarty.llm-openai-1.0.2.zip
 mockarty-cli plugin enable mockarty.llm-openai
 ```
 

@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-github",
   "name": "MCP server: GitHub",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked GitHub MCP server: search code, read files, open and comment on issues, list and create pull requests — with the failures an agent must handle (repository not found, insufficient permissions, rate limit). Drive an agent through a whole GitHub workflow without a token or a real repository.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

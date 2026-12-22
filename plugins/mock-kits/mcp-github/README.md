@@ -6,7 +6,7 @@ A mocked GitHub MCP server: search code, read files, open and comment on issues,
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-github
-mockarty-cli plugin install mockarty.mcp-github-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-github-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-github
 ```
 

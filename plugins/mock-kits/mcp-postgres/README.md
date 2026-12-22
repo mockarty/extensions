@@ -6,7 +6,7 @@ A mocked PostgreSQL MCP server: explore schemas and tables, describe columns and
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-postgres
-mockarty-cli plugin install mockarty.mcp-postgres-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-postgres-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-postgres
 ```
 

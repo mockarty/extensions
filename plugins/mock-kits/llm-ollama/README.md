@@ -6,7 +6,7 @@ A mocked Ollama server: the OpenAI-compatible chat endpoint with streaming and t
 
 ```bash
 mockarty-cli plugin pack examples/plugins/llm-ollama
-mockarty-cli plugin install mockarty.llm-ollama-1.0.0.zip
+mockarty-cli plugin install mockarty.llm-ollama-1.0.2.zip
 mockarty-cli plugin enable mockarty.llm-ollama
 ```
 

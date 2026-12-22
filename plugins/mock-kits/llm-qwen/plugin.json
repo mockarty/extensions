@@ -1,7 +1,7 @@
 {
   "id": "mockarty.llm-qwen",
   "name": "LLM provider: Qwen (DashScope)",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked Qwen API in DashScope's OpenAI-compatible mode: chat with streaming, tool calling, embeddings and the failure paths. Test a Qwen integration without a key or a quota.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

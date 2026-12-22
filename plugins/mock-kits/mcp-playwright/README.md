@@ -6,7 +6,7 @@ A mocked Playwright MCP server: navigate, snapshot, click, type, screenshot, eva
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-playwright
-mockarty-cli plugin install mockarty.mcp-playwright-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-playwright-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-playwright
 ```
 

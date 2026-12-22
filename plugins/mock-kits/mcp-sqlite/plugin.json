@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-sqlite",
   "name": "MCP server: SQLite",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked SQLite MCP server: list and describe tables, read and write rows, and record business insights — with genuine SQLite error text for the failure paths. Useful for testing an agent against a small embedded database it cannot corrupt.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

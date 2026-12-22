@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-slack",
   "name": "MCP server: Slack",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked Slack MCP server: list channels, post and reply to messages, add reactions and look up users — plus the errors a bot really hits (not in channel, channel archived, rate limited). Test a Slack agent without a workspace.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

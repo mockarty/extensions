@@ -1,7 +1,7 @@
 {
   "id": "mockarty.atlassian-teamwork-pack",
   "name": "Atlassian teamwork pack",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Everything a team migrating from Jira and Confluence needs on day one: connectors for both, a seeded project and wiki space, ready test cases, deep links back to the originals, and a macro that shows an issue's state on a wiki page. Declarative — no code runs.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "settings_schema": {
     "type": "object",
     "properties": {

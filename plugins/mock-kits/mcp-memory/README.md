@@ -6,7 +6,7 @@ A mocked Memory MCP server: create entities and relations, add observations and 
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-memory
-mockarty-cli plugin install mockarty.mcp-memory-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-memory-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-memory
 ```
 

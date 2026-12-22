@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-fetch",
   "name": "MCP server: Fetch (web)",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked Fetch MCP server: retrieve a web page as markdown, with the failures an agent has to survive — 404, timeout, and a robots.txt refusal. Lets you test retrieval logic offline and deterministically.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

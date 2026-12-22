@@ -1,12 +1,12 @@
 {
   "id": "mockarty.mcp-playwright",
   "name": "MCP server: Playwright (browser)",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked Playwright MCP server: navigate, snapshot, click, type, screenshot, evaluate and close — with real input schemas so an agent can drive it from tools/list alone. Includes failure cases (element not found, navigation timeout) so you can test how your agent recovers without launching a browser.",
   "author": {"name": "Mockarty", "url": "https://mockarty.ru"},
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

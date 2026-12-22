@@ -19,7 +19,7 @@ server.
 ## Installing
 
 ```bash
-mockarty-cli plugin install mockarty.atlassian-teamwork-pack-1.0.0.zip
+mockarty-cli plugin install mockarty.atlassian-teamwork-pack-1.0.2.zip
 mockarty-cli plugin enable mockarty.atlassian-teamwork-pack
 ```
 

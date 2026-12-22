@@ -32,7 +32,7 @@ else. This kit ships those cases as first-class mocks:
 ## Installing
 
 ```bash
-mockarty-cli plugin install mockarty.gitlab-dev-test-kit-1.0.0.zip
+mockarty-cli plugin install mockarty.gitlab-dev-test-kit-1.0.2.zip
 mockarty-cli plugin enable mockarty.gitlab-dev-test-kit
 ```
 

@@ -1,12 +1,12 @@
 {
   "id": "mockarty.perf-xk6-worker",
   "name": "Performance worker (xk6-style)",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Runs load scripts in a program of its own, supervised by Mockarty. Install it and a new task type appears — there is no runner to deploy, no queue to configure and no sidecar to wire.",
   "author": { "name": "Mockarty", "url": "https://mockarty.ru" },
   "homepage": "https://mockarty.ru/docs/plugins",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "permissions": ["runtime:managed-worker"],
   "settings_schema": {
     "type": "object",

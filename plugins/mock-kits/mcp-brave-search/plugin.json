@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-brave-search",
   "name": "MCP server: Brave Search",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked Brave Search MCP server: web and local search with realistic result shapes, plus the quota error and the empty-result case an agent must handle gracefully. Test search-and-summarise flows deterministically, with no API key and no per-query cost.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

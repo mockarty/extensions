@@ -6,7 +6,7 @@ A mocked Fetch MCP server: retrieve a web page as markdown, with the failures an
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-fetch
-mockarty-cli plugin install mockarty.mcp-fetch-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-fetch-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-fetch
 ```
 

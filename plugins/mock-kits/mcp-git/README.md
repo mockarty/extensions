@@ -6,7 +6,7 @@ A mocked Git MCP server: inspect status and diffs, read the log, create branches
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-git
-mockarty-cli plugin install mockarty.mcp-git-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-git-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-git
 ```
 

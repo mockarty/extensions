@@ -6,7 +6,7 @@ A mocked DeepSeek API (OpenAI-compatible): chat with streaming, tool calling, a 
 
 ```bash
 mockarty-cli plugin pack examples/plugins/llm-deepseek
-mockarty-cli plugin install mockarty.llm-deepseek-1.0.0.zip
+mockarty-cli plugin install mockarty.llm-deepseek-1.0.2.zip
 mockarty-cli plugin enable mockarty.llm-deepseek
 ```
 

@@ -6,7 +6,7 @@ A mocked Anthropic Messages API: streaming in Anthropic's own SSE event format (
 
 ```bash
 mockarty-cli plugin pack examples/plugins/llm-anthropic
-mockarty-cli plugin install mockarty.llm-anthropic-1.0.0.zip
+mockarty-cli plugin install mockarty.llm-anthropic-1.0.2.zip
 mockarty-cli plugin enable mockarty.llm-anthropic
 ```
 

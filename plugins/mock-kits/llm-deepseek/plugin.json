@@ -1,7 +1,7 @@
 {
   "id": "mockarty.llm-deepseek",
   "name": "LLM provider: DeepSeek",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked DeepSeek API (OpenAI-compatible): chat with streaming, tool calling, a deepseek-reasoner reply carrying reasoning_content, balance, and the usual failure paths. Set the base URL to the mock and test without spending tokens.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

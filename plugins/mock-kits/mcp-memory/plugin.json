@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-memory",
   "name": "MCP server: Memory (knowledge graph)",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked Memory MCP server: create entities and relations, add observations and search the graph. Gives an agent a deterministic memory contour to test recall logic against, with no shared state to reset between runs.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

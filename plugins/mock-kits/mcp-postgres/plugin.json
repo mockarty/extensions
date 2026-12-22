@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-postgres",
   "name": "MCP server: PostgreSQL",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked PostgreSQL MCP server: explore schemas and tables, describe columns and run read-only queries — including the refusals a safe server enforces (write statements rejected) and real SQL errors. Test a data agent without a database.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

@@ -1,7 +1,7 @@
 {
   "id": "mockarty.agent-sdlc-pack",
   "name": "Agent SDLC pack",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Turns an empty namespace into one an autonomous tester can work in: the knowledge it reads, the workflow it follows, the checks it runs, the events it reports and the links it leaves behind. Everything a person sees, the agent can reach too.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "settings_schema": {
     "type": "object",
     "properties": {

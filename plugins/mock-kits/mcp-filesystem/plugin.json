@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-filesystem",
   "name": "MCP server: Filesystem",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked Filesystem MCP server: read, write, edit, list and search files, with the sandbox refusals a real one enforces (path outside the allowed directories, file not found). Test an agent's file-handling logic without letting it near a real disk.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

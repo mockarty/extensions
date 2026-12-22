@@ -6,7 +6,7 @@ A mocked Slack MCP server: list channels, post and reply to messages, add reacti
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-slack
-mockarty-cli plugin install mockarty.mcp-slack-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-slack-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-slack
 ```
 

@@ -6,7 +6,7 @@ A mocked SQLite MCP server: list and describe tables, read and write rows, and r
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-sqlite
-mockarty-cli plugin install mockarty.mcp-sqlite-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-sqlite-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-sqlite
 ```
 

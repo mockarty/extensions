@@ -6,7 +6,7 @@ A mocked Filesystem MCP server: read, write, edit, list and search files, with t
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-filesystem
-mockarty-cli plugin install mockarty.mcp-filesystem-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-filesystem-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-filesystem
 ```
 

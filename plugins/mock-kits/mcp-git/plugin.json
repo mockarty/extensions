@@ -1,7 +1,7 @@
 {
   "id": "mockarty.mcp-git",
   "name": "MCP server: Git",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A mocked Git MCP server: inspect status and diffs, read the log, create branches and commit — including the errors an agent hits (not a repository, nothing staged, merge conflict). Test a code agent's git flow without touching a working tree.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins-authoring",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "contributes": {
     "mock_kits": [
       {

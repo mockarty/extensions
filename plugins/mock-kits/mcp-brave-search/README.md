@@ -6,7 +6,7 @@ A mocked Brave Search MCP server: web and local search with realistic result sha
 
 ```bash
 mockarty-cli plugin pack examples/plugins/mcp-brave-search
-mockarty-cli plugin install mockarty.mcp-brave-search-1.0.0.zip
+mockarty-cli plugin install mockarty.mcp-brave-search-1.0.2.zip
 mockarty-cli plugin enable mockarty.mcp-brave-search
 ```
 

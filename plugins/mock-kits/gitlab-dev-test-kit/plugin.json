@@ -1,7 +1,7 @@
 {
   "id": "mockarty.gitlab-dev-test-kit",
   "name": "GitLab dev/test kit",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A GitLab API v4 contour you can develop and test against without a GitLab: projects, branches, commits, merge requests with approvals and conflicts, pipelines with jobs and logs, issues, the registry — plus the pagination, rate limits and error codes real integrations trip over.",
   "author": {
     "name": "Mockarty",
@@ -9,7 +9,7 @@
   },
   "homepage": "https://mockarty.ru/docs/plugins",
   "license": "MIT",
-  "min_mockarty_version": "1.0.0",
+  "min_mockarty_version": "1.0.0-beta.7",
   "settings_schema": {
     "type": "object",
     "properties": {

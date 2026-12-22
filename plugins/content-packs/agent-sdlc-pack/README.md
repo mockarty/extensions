@@ -26,7 +26,7 @@ pages — the agent follows them, not this README.
 ## Installing
 
 ```bash
-mockarty-cli plugin install mockarty.agent-sdlc-pack-1.0.0.zip
+mockarty-cli plugin install mockarty.agent-sdlc-pack-1.0.2.zip
 mockarty-cli plugin enable mockarty.agent-sdlc-pack
 ```
 

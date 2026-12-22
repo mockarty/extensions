@@ -6,7 +6,7 @@ A mocked Qwen API in DashScope's OpenAI-compatible mode: chat with streaming, to
 
 ```bash
 mockarty-cli plugin pack examples/plugins/llm-qwen
-mockarty-cli plugin install mockarty.llm-qwen-1.0.0.zip
+mockarty-cli plugin install mockarty.llm-qwen-1.0.2.zip
 mockarty-cli plugin enable mockarty.llm-qwen
 ```
 
